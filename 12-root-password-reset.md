@@ -10,3 +10,4 @@
 - Reboot the system: `/usr/sbin/reboot -f`
 
 You can also follow the steps in [this video](https://www.youtube.com/watch?v=lmOTDfwi4H0).
+Try also this method [make sure to know both of them before passing the exam](https://www.youtube.com/watch?v=y7Qy9MiIzAc)
